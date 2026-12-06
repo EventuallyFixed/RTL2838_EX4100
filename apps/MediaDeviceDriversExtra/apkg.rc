@@ -1,0 +1,23 @@
+Package:			MediaDeviceDriversExtra
+Version:			1.0.0
+Packager:			EventuallyFixed
+Email:
+Homepage:			https://github.com/EventuallyFixed/RTL2838_EX4100
+Description:		TV/Media Device Drivers plus Realtek RTL28xxU DVB-T USB sticks (e.g. 0bda:2838), for the EX4100. Replaces TV/Media Device Drivers: disable that app first.
+Icon:				logo.svg
+AddonShowName:		TV/Media Device Drivers Extra
+AddonIndexPage:
+AddonUsedPort:
+AddonDefaultPort:
+AddonDefaultGroup:
+AddonDefaultUser:
+InstDepend:
+InstConflict:
+StartDepend:
+StartConflict:		MediaDeviceDrivers
+CenterType:			1
+UserControl:		0
+MinFWVer:			5.27.157
+MaxFWVer:
+IndividualFlag:		1
+Hidden:				off
